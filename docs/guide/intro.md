@@ -137,7 +137,8 @@ Vibe Trading 诞生于对传统量化交易系统的思考：
 
 ## 许可证
 
-本项目采用 MIT 许可证发布，欢迎自由使用、修改和分发。
+本项目采用 [MITNC-1.0](https://github.com/encyc/vibe-trading/blob/main/LICENSE)
+（MIT + NO CLAUDE License）发布，欢迎自由使用、修改和分发。
 
 ## 贡献
 

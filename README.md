@@ -190,7 +190,10 @@ uv run test_historical.py  # 访问 http://localhost:8000
 
 ## 📄 许可证
 
-MIT License
+[MITNC-1.0](LICENSE)（MIT + NO CLAUDE License）
+
+许可证全文见 [LICENSE](LICENSE)，上游说明见
+[the-shop/mitnc](https://github.com/the-shop/mitnc)。
 
 ## Star History
 

@@ -156,4 +156,6 @@ uv run pytest --cov=vibe_trading --cov-report=html
 
 ## 许可证
 
-通过贡献代码，你同意你的贡献将根据项目的 [MIT License](https://github.com/encyc/vibe-trading/blob/main/LICENSE) 进行许可。
+通过贡献代码，你同意你的贡献将根据项目的
+[MITNC-1.0](https://github.com/encyc/vibe-trading/blob/main/LICENSE)
+（MIT + NO CLAUDE License）进行许可。
